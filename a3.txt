@@ -1,0 +1,1 @@
+even when all files fails this should not fail
